@@ -17,16 +17,22 @@ Automated web scraper built with Python (`requests`, `BeautifulSoup4`, `pandas`)
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/ecommerce-price-scraper.git](https://github.com/YOUR_USERNAME/ecommerce-price-scraper.git)
+   git clone https://github.com/YOUR_USERNAME/ecommerce-price-scraper.git
    cd ecommerce-price-scraper
+   ```
 
 2. Create a virtual environment and install dependencies:
+   ```bash
    python -m venv venv
    source venv/bin/activate  # On Windows: venv\Scripts\activate
    pip install -r requirements.txt
+   ```
 
 3. Run the scraper:
+   ```bash
    python scraper.py
+   ```
 
 ## Sample Output
-- The script generates scraped_products.xlsx and scraped_products.csv containing:Title | Price | Availability | URL
+The script generates `scraped_products.xlsx` and `scraped_products.csv` containing:
+`Title` | `Price` | `Availability` | `URL`
