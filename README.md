@@ -17,7 +17,7 @@ Automated web scraper built with Python (`requests`, `BeautifulSoup4`, `pandas`)
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/prodania830-dotcom/ecommerce-price-scraper.git
+   git clone https://github.com/danylo-smaha/ecommerce-price-scraper.git
    cd ecommerce-price-scraper
    ```
 
